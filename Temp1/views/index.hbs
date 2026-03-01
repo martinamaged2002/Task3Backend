@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>Weather App</title>
+</head>
+<body>
+  <div class="form-container">
+      <form id="form1" action="/weather" method="GET">
+          <h2>
+              <i class="fas fa-cloud-sun weather-icon"></i>
+              Weather Search
+          </h2>
+          <input type="text" id="address" placeholder="Enter Contry Name" required>
+          <button type="submit"><b>Get Weather</b></button>
+      </form>
+      <div id="result" ></div>
+      <p id='location'></p>
+      <p id='latitude'></p>
+      <p id="longitude"></p>
+      <p id='forecast'></p>
+      <p id='error'></p>
+      
+  </div>
+      <script src="js/script.js"></script>
+</body>
+</html>
+
+
